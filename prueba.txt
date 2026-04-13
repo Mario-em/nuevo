@@ -2,3 +2,5 @@
 hola de nuevo
 hola desde la nueva rama
 esto es el conflicto desde el master
+esto es el conflicto desde la rama-conflicto
+
